@@ -1,0 +1,15 @@
+{
+  "name": "养生打卡",
+  "short_name": "养生打卡",
+  "description": "每天打卡，加上农历节气、天气和按体质的养生建议",
+  "lang": "zh-CN",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#E6E9E6",
+  "theme_color": "#E6E9E6",
+  "icons": [
+    { "src": "icons/192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
